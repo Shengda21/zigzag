@@ -1,0 +1,2 @@
+pooled (analysis.json): changes 97, Betti-unchanged 48 (30 increases, 18 decreases), decreases remove only zh/@I cells: True; final cell counts 17..33; (1,0) held from steps [272, 304, 272, 272, 272, 240, 256, 288]
+median over paraphrases: changes 97, Betti-unchanged 48 (30 increases, 18 decreases), decreases remove only zh/@I cells: True; final cell counts 17..33; (1,0) held from steps [272, 304, 272, 272, 272, 240, 256, 288]

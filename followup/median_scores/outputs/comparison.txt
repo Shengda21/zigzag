@@ -1,0 +1,34 @@
+== grokking, ten arms
+  MODP_world705_seed1 all criteria robust: pooled True | median True
+  MODP_world705_seed1 temporal p: pooled 0.001 | median 0.001
+  MODP_world705_seed2 all criteria robust: pooled False | median False
+  MODP_world705_seed2 temporal p: pooled 0.001 | median 0.001
+  MODP_world705_seed3 all criteria robust: pooled False | median False
+  MODP_world705_seed3 temporal p: pooled 0.001 | median 0.001
+  MODP_world705_seed4 all criteria robust: pooled False | median False
+  MODP_world705_seed4 temporal p: pooled 0.001 | median 0.001
+  MODP_world705_seed5 all criteria robust: pooled False | median False
+  MODP_world705_seed5 temporal p: pooled 0.001 | median 0.001
+  MODP_world706_seed1 all criteria robust: pooled False | median False
+  MODP_world706_seed1 temporal p: pooled 0.001 | median 0.001
+  MODP_world706_seed2 all criteria robust: pooled False | median False
+  MODP_world706_seed2 temporal p: pooled 0.001 | median 0.001
+  MODP_world706_seed3 all criteria robust: pooled False | median False
+  MODP_world706_seed3 temporal p: pooled 0.001 | median 0.001
+  MODP_world706_seed4 all criteria robust: pooled False | median False
+  MODP_world706_seed4 temporal p: pooled 0.001 | median 0.001
+  MODP_world706_seed5 all criteria robust: pooled False | median False
+  MODP_world706_seed5 temporal p: pooled 0.001 | median 0.001
+  fields point, support, robust, all_robust, detail that differ in some arm: none
+== Pythia, 55 checkpoints
+  point-estimate exits: pooled 47 | median 49   <-- differs
+  robust exits: pooled 0 | median 0
+  preregistered hypothesis H_P1: pooled False | median False
+  decreases of beta_1: pooled [] | median [('edge_loss', 0.75, 28000, 0.154)]   <-- differs
+  component merges at theta 0.6 with support >= 0.95: pooled [(7000, ['e_iso_us'], 1.0), (8000, ['e_caesar3_caesar3upper'], 1.0), (9000, ['e_word_upper'], 0.981), (19000, ['e_reverse_upperreverse'], 0.995), (22000, ['e_iso_text'], 0.959)] | median [(7000, ['e_iso_us'], 1.0), (8000, ['e_caesar3_caesar3upper'], 1.0), (9000, ['e_word_upper'], 0.972), (22000, ['e_iso_text', 'e_reverse_upperreverse'], 0.953)]   <-- differs
+  temporal test (observed, null median, p): pooled (53.1429, 167.1429, 0.001) | median (60.5714, 171.1429, 0.001)   <-- differs
+  degree-zero bars at theta 0.6: pooled {'zigzag_bars': 20, 'zigzag_finite': 8, 'mono_bars': 17, 'mono_finite': 5} | median {'zigzag_bars': 22, 'zigzag_finite': 10, 'mono_bars': 17, 'mono_finite': 5}   <-- differs
+  supports of the bars found only by the zigzag: pooled [0.71, 0.668, 0.702] | median [0.681, 0.787, 0.457, 0.462, 0.76]   <-- differs
+== Pythia, first 33 checkpoints
+  point-estimate exits: pooled 22 | median 30   <-- differs
+  robust exits: pooled 0 | median 0

@@ -1,0 +1,50 @@
+forgetting (RCN12_FORGET3), six confirmation arms
+  world635_S1: max|pooled-median| 0.000000; differing complexes: grid 0, sweep and grid 0; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {1: 4, 2: 35}, unbalanced cells []
+    world635_S1: 200 bootstrap replicates, max|pooled-median| 0.000000
+  world635_S2: max|pooled-median| 0.000000; differing complexes: grid 0, sweep and grid 0; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {1: 4, 2: 35}, unbalanced cells []
+    world635_S2: 200 bootstrap replicates, max|pooled-median| 0.000000
+  world636_S1: max|pooled-median| 0.000000; differing complexes: grid 0, sweep and grid 0; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {1: 4, 2: 35}, unbalanced cells []
+    world636_S1: 200 bootstrap replicates, max|pooled-median| 0.000000
+  world636_S2: max|pooled-median| 0.000000; differing complexes: grid 0, sweep and grid 0; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {1: 4, 2: 35}, unbalanced cells []
+    world636_S2: 200 bootstrap replicates, max|pooled-median| 0.000000
+  world637_S1: max|pooled-median| 0.000000; differing complexes: grid 0, sweep and grid 0; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {1: 4, 2: 35}, unbalanced cells []
+    world637_S1: 200 bootstrap replicates, max|pooled-median| 0.000000
+  world637_S2: max|pooled-median| 0.000000; differing complexes: grid 0, sweep and grid 0; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {1: 4, 2: 35}, unbalanced cells []
+    world637_S2: 200 bootstrap replicates, max|pooled-median| 0.000000
+forgetting, continued-pretraining variant (X2)
+  world635_S1_raw: max|pooled-median| 0.000000; differing complexes: grid 0, sweep and grid 0; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {1: 4, 2: 35}, unbalanced cells []
+    world635_S1_raw: 200 bootstrap replicates, max|pooled-median| 0.000000
+  world636_S1_raw: max|pooled-median| 0.000000; differing complexes: grid 0, sweep and grid 0; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {1: 4, 2: 35}, unbalanced cells []
+    world636_S1_raw: 200 bootstrap replicates, max|pooled-median| 0.000000
+grokking, ten arms
+  MODP_world705_seed1: max|pooled-median| 0.214286; differing complexes: grid 7, sweep and grid 41; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world705_seed1: 200 bootstrap replicates, max|pooled-median| 0.500000
+  MODP_world705_seed2: max|pooled-median| 0.200000; differing complexes: grid 7, sweep and grid 34; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world705_seed2: 200 bootstrap replicates, max|pooled-median| 0.500000
+  MODP_world705_seed3: max|pooled-median| 0.142857; differing complexes: grid 7, sweep and grid 33; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world705_seed3: 200 bootstrap replicates, max|pooled-median| 0.500000
+  MODP_world705_seed4: max|pooled-median| 0.142857; differing complexes: grid 7, sweep and grid 36; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world705_seed4: 200 bootstrap replicates, max|pooled-median| 0.428571
+  MODP_world705_seed5: max|pooled-median| 0.125000; differing complexes: grid 6, sweep and grid 30; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world705_seed5: 200 bootstrap replicates, max|pooled-median| 0.500000
+  MODP_world706_seed1: max|pooled-median| 0.500000; differing complexes: grid 3, sweep and grid 25; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world706_seed1: 200 bootstrap replicates, max|pooled-median| 0.500000
+  MODP_world706_seed2: max|pooled-median| 0.125000; differing complexes: grid 3, sweep and grid 24; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world706_seed2: 200 bootstrap replicates, max|pooled-median| 0.500000
+  MODP_world706_seed3: max|pooled-median| 0.125000; differing complexes: grid 3, sweep and grid 24; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world706_seed3: 200 bootstrap replicates, max|pooled-median| 0.500000
+  MODP_world706_seed4: max|pooled-median| 0.250000; differing complexes: grid 6, sweep and grid 37; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world706_seed4: 200 bootstrap replicates, max|pooled-median| 0.500000
+  MODP_world706_seed5: max|pooled-median| 0.500000; differing complexes: grid 3, sweep and grid 25; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 13}, unbalanced cells []
+    MODP_world706_seed5: 200 bootstrap replicates, max|pooled-median| 0.500000
+Pythia-1.4B, 55 checkpoints
+  pythia-1.4b (55 checkpoints): max|pooled-median| 0.125000; differing complexes: grid 7, sweep and grid 46; max|median_models.py - direct median| 0.0e+00; cells by number of paraphrases {2: 26, 3: 23}, cells with unequal item counts 0
+cross-lingual, eight arms (median over paraphrases 0 and 1 of each language)
+  world501_MONO1: max|pooled-median| over 33 cells x 33 checkpoints = 0.125000
+  world501_MONO2: max|pooled-median| over 33 cells x 33 checkpoints = 0.062500
+  world501_MULTI1: max|pooled-median| over 33 cells x 33 checkpoints = 0.000000
+  world501_MULTI2: max|pooled-median| over 33 cells x 33 checkpoints = 0.031250
+  world502_MONO1: max|pooled-median| over 33 cells x 33 checkpoints = 0.093750
+  world502_MONO2: max|pooled-median| over 33 cells x 33 checkpoints = 0.031250
+  world502_MULTI1: max|pooled-median| over 33 cells x 33 checkpoints = 0.093750
+  world502_MULTI2: max|pooled-median| over 33 cells x 33 checkpoints = 0.125000

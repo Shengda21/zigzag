@@ -1,0 +1,52 @@
+1. cells that leave K_t(0.6) after entering it
+   e_caesar3_caesar3upper: enters at 8000, last absent at 13000, score between 0.594 and 0.719 from entry to last absence
+   e_reverse_upperreverse: enters at 10000, last absent at 49000, score between 0.531 and 0.719 from entry to last absence
+   e_word_upper: enters at 9000, last absent at 10000, score between 0.594 and 0.688 from entry to last absence
+2. changes of K_t(0.6) from step 79000 on: none
+3. degree-zero bars at theta = 0.6 found only by the union zigzag
+   10000 -> 10000, support 0.681: absent at 10000 but present before ['e_word_upper'] and after ['e_word_upper']
+   13000 -> 13000, support 0.787: absent at 13000 but present before ['e_caesar3_caesar3upper', 'e_reverse_upperreverse'] and after ['e_caesar3_caesar3upper']
+   13000 -> 19000, support 0.457: absent at 13000 but present before ['e_caesar3_caesar3upper', 'e_reverse_upperreverse'] and after ['e_caesar3_caesar3upper']
+   28000 -> 28000, support 0.462: absent at 28000 but present before ['e_reverse_upperreverse'] and after ['e_reverse_upperreverse']
+   49000 -> 49000, support 0.76: absent at 49000 but present before ['e_reverse_upperreverse'] and after ['e_reverse_upperreverse']
+4. presence of the date cells (1 = in K_t(theta)), checkpoints in order
+   theta 0.7
+     e_iso_us           ......1111111111111111.11111111111111.11111111111111111
+     e_iso_text         ..............11111111111111111111111111111111111111111
+     e_us_text          ..............1..1..11111111111111111111111111111111111
+     face_iso_us_text   ..............1..1..11.11111111111111.11111111111111111
+   theta 0.75
+     e_iso_us           ......1111111111111111.11111111111111.11111111111111111
+     e_iso_text         ..............1111...1111111111111111111111111111111111
+     e_us_text          ..............1..1..11111111111111111111111111111111111
+     face_iso_us_text   .................1...1.11111111111111.11111111111111111
+   theta 0.8
+     e_iso_us           ........1111..1111.111.1111111111.111.11111111111111111
+     e_iso_text         ...............1.1...111111.111111111111111111111111111
+     e_us_text          .................1...1111.11111111111111111111111111111
+     face_iso_us_text   .................1...1.11.1.11111.111.11111111111111111
+   theta 0.85
+     e_iso_us           ........1.11..1111.111.1111111111.111.11.111.1.1...1111
+     e_iso_text         .....................1.1.11.1...11.11111111111111111111
+     e_us_text          .................1.....11.11.11111111111111111111111111
+     face_iso_us_text   .......................1..1.....1..11.11.111.1.1...1111
+   theta 0.9
+     e_iso_us           ........1.1...1111.1.1.1.11111.11.111..1.1.....1...11..
+     e_iso_text         .........................11.1...11...1.1111111111111111
+     e_us_text          ........................1.11.11111111111111111111111111
+     face_iso_us_text   ..........................1.....1......1.1.....1...11..
+5. degree-one bars of the union zigzag
+   theta 0.6: none
+   theta 0.65: none
+   theta 0.7: none
+   theta 0.75: bar (27, 29) born at bridge 22000/25000, last node at bridge 25000/28000; only at 22000: []; only at 25000: ['e_iso_text', 'e_us_text']
+   theta 0.8: none
+   theta 0.85: bar (49, 49) born at bridge 55000/58000, last node at bridge 55000/58000; only at 55000: ['e_us_text']; only at 58000: ['e_iso_text']; transition class, support 0.289 at the same bridge, 0.326 within one checkpoint
+   theta 0.85: bar (55, 55) born at bridge 64000/67000, last node at bridge 64000/67000; only at 64000: ['e_us_text']; only at 67000: ['e_iso_text']; transition class, support 0.181 at the same bridge, 0.240 within one checkpoint
+   theta 0.85: bar (57, 57) born at bridge 67000/70000, last node at bridge 67000/70000; only at 67000: ['e_iso_text']; only at 70000: ['e_us_text']; transition class, support 0.132 at the same bridge, 0.287 within one checkpoint
+   theta 0.85: bar (67, 67) born at bridge 82000/85000, last node at bridge 82000/85000; only at 82000: ['e_iso_text']; only at 85000: ['e_iso_us']; transition class, support 0.327 at the same bridge, 0.329 within one checkpoint
+   theta 0.9: bar (49, 49) born at bridge 55000/58000, last node at bridge 55000/58000; only at 55000: ['e_us_text']; only at 58000: ['e_iso_text', 'e_iso_us']; transition class, support 0.251 at the same bridge, 0.342 within one checkpoint
+   theta 0.9: bar (55, 55) born at bridge 64000/67000, last node at bridge 64000/67000; only at 64000: ['e_us_text', 'e_word_upper']; only at 67000: ['e_iso_text']; transition class, support 0.184 at the same bridge, 0.306 within one checkpoint
+   theta 0.9: bar (57, 57) born at bridge 67000/70000, last node at bridge 67000/70000; only at 67000: ['e_iso_text']; only at 70000: ['e_us_text', 'e_word_upper']; transition class, support 0.145 at the same bridge, 0.319 within one checkpoint
+   theta 0.9: bar (67, 67) born at bridge 82000/85000, last node at bridge 82000/85000; only at 82000: ['e_iso_text']; only at 85000: ['e_iso_us']; transition class, support 0.328 at the same bridge, 0.332 within one checkpoint
+   theta 0.9: bar (73, 73) born at bridge 91000/94000, last node at bridge 91000/94000; only at 91000: ['e_iso_us']; only at 94000: ['e_iso_text', 'e_word_upper']; transition class, support 0.442 at the same bridge, 0.501 within one checkpoint

@@ -58,6 +58,13 @@ temporal tests. Where only a legacy temporal statistic is available, it
 compares the other archived fields and labels the legacy statistic. See the
 [follow-up guide](followup/README.md) for the separate reproduction commands.
 
+The current manuscript scores a cell by the median over its prompt paraphrases
+(Eq. (3.3)), while the analyses above pool all paraphrases. The
+[median-score recomputation](followup/median_scores/README.md) repeats every
+affected analysis with the median. The reported forgetting, X2, cross-lingual and
+grokking results are unchanged; the Pythia numbers and figure of the manuscript are
+the median version.
+
 ## 3. Experiment and analysis guide
 
 | Manuscript anchor | Script / data |
@@ -66,7 +73,7 @@ compares the other archived fields and labels the legacy statistic. See the
 | `sec:ex-sweep`; Supplements S2--S3 | `paper_sec4/theta_sweep.py`; `followup/e0_e3/`, `followup/confidence/`, `followup/behavior/`, `followup/e5_cpu_audit/` contain the later bootstrap, finite-population, matched-behavior and exact-chain checks |
 | `sec:ex-count`; Supplement S3 | `cloud_return_20260923/analysis/crosslingual/world50*/analysis.json`, `zz_analyze.py --design crosslingual`, original figure scripts |
 | `sec:ex-grok`; Supplement S3 | `zz_robust.py --line grok`, `analysis_r4/grokking_confirm_posthoc/`, `paper_sec4/check_grok_tier2.py` |
-| `sec:ex-pythia`; Supplement S3 | merged 55-checkpoint outputs in `cloud_return_round5/public_ckpt/runs_merged`; `analysis_r5/pythia_runs/`; `paper_sec4/pythia_h0_bars.py`; `paper_scripts/fill_pythia_numbers.py` |
+| `sec:ex-pythia`; Supplement S3 | merged 55-checkpoint outputs in `cloud_return_round5/public_ckpt/runs_merged`; `analysis_r5/pythia_runs/`; `paper_sec4/pythia_h0_bars.py`; `paper_scripts/fill_pythia_numbers.py`; median-score version in `followup/median_scores/` |
 | Supplement S4 (`supp:details`) | Original protocol amendments, hardware comparison and session records; `compare_replication.py` |
 | `sec:ex-e4`; Supplement S5 | Frozen `followup/e4_v4/` source and result addendum, plus `followup/e4_full_invariant_pilot/`; large raw archives listed separately |
 | `sec:ex-composition`; Supplement S6 | `followup/composition/` source bundle and verified archive/adapter index; visible-state controls, fixed failures and all six training sources |
@@ -151,4 +158,5 @@ Qwen2.5 under the Qwen licence.
 仓库提供原始实验的逐题评测与复算脚本，以及后续实验的协议、代码和结果。
 七算子实验包含主确认、等步数对照和留出程序模式评测，共 18 组，全部通过预设判据。
 [后续实验指南](followup/README.md) 列出了复算命令和所需数据。
+当前稿件按式 (3.3) 对各措辞的得分取中位数，[中位数复算](followup/median_scores/README.md) 给出相应脚本和结果。
 [自训权重](https://github.com/Shengda21/zigzag/releases/tag/trained-weights-v1) 可从 GitHub 下载。公开基座由原发布方提供，大型原始数据归档另存。

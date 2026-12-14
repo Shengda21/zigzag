@@ -95,7 +95,9 @@ def fig_forget(run='world637_S1'):
     b.set_ylabel('$\\mathrm{H}_1$ bars of $K_B$\n(zigzag, $\\theta=0.8$)', fontsize=7.5)
     b.legend(loc='upper left', frameon=False, ncol=2)
     c = ax[2]
-    mono = r['detail']['zigzag']['0.8']['mono_bars']
+    # historical-union bars are stored on the 2T+1 node indices of the zigzag machinery, where the bridge node 2j+1 is
+    # K~_j u K~_{j+1} = K~_{j+1}; a class born at checkpoint j+1 has start node 2j+1 and is drawn at checkpoint node 2j+2
+    mono = [(s + 1 if s % 2 else s, e) for s, e in r['detail']['zigzag']['0.8']['mono_bars']]
     draw_bars(c, st, mono, 0.0, GREY, label='historical union $\\widetilde K_t$')
     c.text(10, 0.16 * 1.4, '$\\beta_1=5$: two supported classes\nand three artifact classes', fontsize=7, va='center')
     c.set_yticks([])

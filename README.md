@@ -72,7 +72,7 @@ the median version.
 | `sec:ex-forget`; Supplement S1 | `zz_robust.py --line forget3` on `cloud_return_round4/complex_worlds/runs/RCN12_FORGET3`; `paper_scripts/summarise_forget3.py`; `paper_sec4/mv_counts.py` |
 | `sec:ex-sweep`; Supplements S2--S3 | `paper_sec4/theta_sweep.py`; `followup/e0_e3/`, `followup/confidence/`, `followup/behavior/`, `followup/e5_cpu_audit/` contain the later bootstrap, finite-population, matched-behavior and exact-chain checks |
 | `sec:ex-count`; Supplement S3 | `cloud_return_20260923/analysis/crosslingual/world50*/analysis.json`, `zz_analyze.py --design crosslingual`, original figure scripts |
-| `sec:ex-grok`; Supplement S3 | `zz_robust.py --line grok`, `analysis_r4/grokking_confirm_posthoc/`, `paper_sec4/check_grok_tier2.py` |
+| `sec:ex-grok`; Supplement S3 | `zz_robust.py --line grok`, `analysis_r4/grokking_confirm_posthoc/`, `paper_sec4/check_grok_tier2.py`; `paper_sec4/grok_arrows.py` classifies the 70 acquisitions by arrow (Table S1) |
 | `sec:ex-pythia`; Supplement S3 | merged 55-checkpoint outputs in `cloud_return_round5/public_ckpt/runs_merged`; `analysis_r5/pythia_runs/`; `paper_sec4/pythia_h0_bars.py`; `paper_scripts/fill_pythia_numbers.py`; median-score version in `followup/median_scores/` |
 | Supplement S4 (`supp:details`) | Original protocol amendments, hardware comparison and session records; `compare_replication.py` |
 | `sec:ex-e4`; Supplement S5 | Frozen `followup/e4_v4/` source and result addendum, plus `followup/e4_full_invariant_pilot/`; large raw archives listed separately |
